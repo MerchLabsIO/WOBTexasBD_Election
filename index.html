@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Witt O’Brien’s | Texas County Election Hub</title>
+  <link rel="icon" href="assets/wob-logo.png">
+  <meta name="description" content="Texas county and city election hub: all 254 counties, County Judges, 2026 results, and major-county intelligence profiles.">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/">
+      <img class="brand-logo" src="assets/wob-logo.png" alt="Witt O’Brien’s">
+      <span class="brand-text"><strong>Texas County Election Hub</strong><small>254 counties · County Judge &amp; Commissioners Court · General election November 3, 2026</small></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#/" data-nav="table">Table</a>
+      <a href="#/map" data-nav="map">Map</a>
+      <a href="#/results" data-nav="results">Results</a>
+      <a href="#/cities" data-nav="cities">Major Cities</a>
+      <a href="#/sources" data-nav="sources">Data</a>
+    </nav>
+  </header>
+  <div class="banner" id="banner" hidden></div>
+  <main id="app" tabindex="-1"><p class="loading">Loading county data…</p></main>
+  <footer class="foot">
+    <span>Witt O’Brien’s · Unofficial results per county submissions to TAC CIP. Verify against county elections offices before publishing.</span>
+    <span id="build-stamp"></span>
+  </footer>
+  <script src="assets/app.js" type="module"></script>
+</body>
+</html>

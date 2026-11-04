@@ -1,0 +1,21 @@
+{
+  "name": "tx-county-hub",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Texas County Hub — 254 counties, County Judge focus, election results and major-county intelligence profiles.",
+  "scripts": {
+    "dev": "npx --yes serve -l 5173 .",
+    "build:base": "node scripts/build-base.mjs raw/pop.csv raw/us-counties.geo.json",
+    "data:results": "node scripts/fetch-tac-results.mjs 2026",
+    "data:fema": "node scripts/fetch-fema.mjs 2000",
+    "data:federal": "node scripts/fetch-usaspending.mjs",
+    "data:acs": "node scripts/fetch-acs.mjs",
+    "data:intel": "node scripts/build-intel.mjs",
+    "data:all": "npm run data:fema; npm run data:federal; npm run data:acs; npm run data:intel; npm run data:results"
+  },
+  "engines": { "node": ">=20" },
+  "devDependencies": {
+    "cheerio": "^1.0.0"
+  }
+}

@@ -1,0 +1,22 @@
+# Static site — no build step. Data refreshes are committed by the GitHub Action,
+# and each commit triggers a Netlify deploy.
+[build]
+  publish = "."
+  command = "echo 'static site, no build'"
+
+[[headers]]
+  for = "/data/*"
+  [headers.values]
+    Cache-Control = "public, max-age=300"
+    Access-Control-Allow-Origin = "*"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

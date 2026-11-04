@@ -1,0 +1,4 @@
+# Procurement log for competitive intel. One row per award/contract with a Texas county.
+# Sources: county purchasing award postings, Commissioners Court approved agendas/court orders, open-records responses.
+# Amounts as plain numbers; dates YYYY-MM-DD. Lines starting with # are ignored.
+county_fips,vendor,description,amount,start,end,court_order,source_url,notes

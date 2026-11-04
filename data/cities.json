@@ -1,0 +1,214 @@
+{
+ "_meta": {
+  "note": "Mayor and government details are seed values marked 'verify'. City elections are mostly held in May (some in November) and aren't in the TAC county report; add them from the city secretary or county elections office.",
+  "threshold": 200000,
+  "watchList": [
+   "McKinney",
+   "Grand Prairie"
+  ],
+  "watchNote": "Just under 200K in 2020 and growing fast; recent Census estimates may put them over. Confirm against the latest Vintage estimates and promote if so.",
+  "asOf": "2026-11-04"
+ },
+ "cities": [
+  {
+   "slug": "houston",
+   "name": "Houston",
+   "pop2020": 2304580,
+   "counties": [
+    "Harris",
+    "Fort Bend",
+    "Montgomery"
+   ],
+   "mayor": "John Whitmire",
+   "government": "Strong mayor–council",
+   "council": "16 (11 district + 5 at-large)",
+   "confidence": "verify"
+  },
+  {
+   "slug": "san-antonio",
+   "name": "San Antonio",
+   "pop2020": 1434625,
+   "counties": [
+    "Bexar"
+   ],
+   "mayor": "Gina Ortiz Jones",
+   "government": "Council–manager",
+   "council": "10 districts + mayor",
+   "confidence": "verify"
+  },
+  {
+   "slug": "dallas",
+   "name": "Dallas",
+   "pop2020": 1304379,
+   "counties": [
+    "Dallas",
+    "Collin",
+    "Denton",
+    "Kaufman",
+    "Rockwall"
+   ],
+   "mayor": "Eric Johnson",
+   "government": "Council–manager",
+   "council": "14 districts + mayor",
+   "confidence": "verify"
+  },
+  {
+   "slug": "austin",
+   "name": "Austin",
+   "pop2020": 961855,
+   "counties": [
+    "Travis",
+    "Williamson",
+    "Hays"
+   ],
+   "mayor": "Kirk Watson",
+   "government": "Council–manager",
+   "council": "10 districts + mayor",
+   "confidence": "verify"
+  },
+  {
+   "slug": "fort-worth",
+   "name": "Fort Worth",
+   "pop2020": 918915,
+   "counties": [
+    "Tarrant",
+    "Denton",
+    "Parker",
+    "Wise",
+    "Johnson"
+   ],
+   "mayor": "Mattie Parker",
+   "government": "Council–manager",
+   "council": "10 districts + mayor",
+   "confidence": "verify"
+  },
+  {
+   "slug": "el-paso",
+   "name": "El Paso",
+   "pop2020": 678815,
+   "counties": [
+    "El Paso"
+   ],
+   "mayor": "Renard Johnson",
+   "government": "Council–manager",
+   "council": "8 districts + mayor",
+   "confidence": "verify"
+  },
+  {
+   "slug": "arlington",
+   "name": "Arlington",
+   "pop2020": 394266,
+   "counties": [
+    "Tarrant"
+   ],
+   "mayor": null,
+   "government": "Council–manager",
+   "council": "8 + mayor",
+   "confidence": "verify"
+  },
+  {
+   "slug": "corpus-christi",
+   "name": "Corpus Christi",
+   "pop2020": 317863,
+   "counties": [
+    "Nueces",
+    "Kleberg",
+    "San Patricio",
+    "Aransas"
+   ],
+   "mayor": "Paulette Guajardo",
+   "government": "Council–manager",
+   "council": "8 + mayor",
+   "confidence": "verify"
+  },
+  {
+   "slug": "plano",
+   "name": "Plano",
+   "pop2020": 285494,
+   "counties": [
+    "Collin",
+    "Denton"
+   ],
+   "mayor": "John Muns",
+   "government": "Council–manager",
+   "council": "8 incl. mayor",
+   "confidence": "verify"
+  },
+  {
+   "slug": "lubbock",
+   "name": "Lubbock",
+   "pop2020": 257141,
+   "counties": [
+    "Lubbock"
+   ],
+   "mayor": "Mark McBrayer",
+   "government": "Council–manager",
+   "council": "6 districts + mayor",
+   "confidence": "verify"
+  },
+  {
+   "slug": "irving",
+   "name": "Irving",
+   "pop2020": 256684,
+   "counties": [
+    "Dallas"
+   ],
+   "mayor": null,
+   "government": "Council–manager",
+   "council": null,
+   "confidence": "verify"
+  },
+  {
+   "slug": "laredo",
+   "name": "Laredo",
+   "pop2020": 255205,
+   "counties": [
+    "Webb"
+   ],
+   "mayor": "Victor Treviño",
+   "government": "Council–manager",
+   "council": "8 districts + mayor",
+   "confidence": "verify"
+  },
+  {
+   "slug": "garland",
+   "name": "Garland",
+   "pop2020": 246018,
+   "counties": [
+    "Dallas",
+    "Collin",
+    "Rockwall"
+   ],
+   "mayor": null,
+   "government": "Council–manager",
+   "council": null,
+   "confidence": "verify"
+  },
+  {
+   "slug": "frisco",
+   "name": "Frisco",
+   "pop2020": 200509,
+   "counties": [
+    "Collin",
+    "Denton"
+   ],
+   "mayor": null,
+   "government": "Council–manager",
+   "council": null,
+   "confidence": "verify"
+  },
+  {
+   "slug": "amarillo",
+   "name": "Amarillo",
+   "pop2020": 200393,
+   "counties": [
+    "Potter",
+    "Randall"
+   ],
+   "mayor": null,
+   "government": "Council–manager",
+   "council": "4 + mayor",
+   "confidence": "verify"
+  }
+ ]
+}

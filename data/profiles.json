@@ -1,0 +1,733 @@
+{
+ "_meta": {
+  "asOf": "2026-11-04",
+  "status": "PRELIMINARY SEED. Election items marked 'reported' come from news coverage on Nov 3-4, 2026 and are unofficial until canvass. Items marked 'verify' are from prior knowledge and must be checked against the cited source before publishing. Disaster, federal-funds and demographic blocks are overwritten by the pipelines in /scripts when they run.",
+  "confidence": {
+   "reported": "From cited news coverage, unofficial",
+   "verify": "Seed value, confirm against source",
+   "pipeline": "Filled automatically by a script"
+  }
+ },
+ "48201": {
+  "seat": "Houston",
+  "judge": {
+   "name": "Letitia Plummer",
+   "party": "D",
+   "status": "Judge-elect (reported)",
+   "outgoing": "Lina Hidalgo (D)",
+   "takesOffice": "2027-01-01"
+  },
+  "race2026": {
+   "winner": "Letitia Plummer (D)",
+   "winnerPct": 60.95,
+   "runnerUp": "Orlando Sanchez (R)",
+   "runnerUpPct": 39.05,
+   "winnerVotes": 816215,
+   "runnerUpVotes": 522866,
+   "called": "Sanchez conceded",
+   "confidence": "reported",
+   "source": "https://www.click2houston.com/decision-2026/2026/11/04/letitia-plummer-declares-historic-victory-in-harris-county-judge-race-beating-orlando-sanchez/"
+  },
+  "priorities": [
+   {
+    "title": "County services delivery",
+    "detail": "Plummer campaigned on prioritizing core county services.",
+    "confidence": "reported"
+   },
+   {
+    "title": "Flock camera contract",
+    "detail": "Plummer called for changes to the county's Flock license-plate camera contract — an early procurement flashpoint.",
+    "confidence": "reported"
+   },
+   {
+    "title": "Property taxes & spending",
+    "detail": "Property tax burden and government spending were central campaign issues on both sides.",
+    "confidence": "reported"
+   },
+   {
+    "title": "Flood control & storm resilience",
+    "detail": "Post-Harvey bond program, Beryl/derecho grid and debris lessons, drainage capital program.",
+    "confidence": "verify"
+   },
+   {
+    "title": "Public safety & jail",
+    "detail": "Jail population, staffing and outsourcing of inmates; court backlog.",
+    "confidence": "verify"
+   }
+  ],
+  "disasters": [
+   {
+    "dr": 4798,
+    "year": 2024,
+    "title": "Hurricane Beryl",
+    "type": "Hurricane",
+    "confidence": "verify"
+   },
+   {
+    "dr": 4781,
+    "year": 2024,
+    "title": "Severe storms, straight-line winds (Houston derecho), tornadoes, flooding",
+    "type": "Severe Storm",
+    "confidence": "verify"
+   },
+   {
+    "dr": 4586,
+    "year": 2021,
+    "title": "Winter Storm Uri",
+    "type": "Severe Ice Storm",
+    "confidence": "verify"
+   },
+   {
+    "dr": 4485,
+    "year": 2020,
+    "title": "COVID-19 Pandemic",
+    "type": "Biological",
+    "confidence": "verify"
+   },
+   {
+    "dr": 4332,
+    "year": 2017,
+    "title": "Hurricane Harvey",
+    "type": "Hurricane",
+    "confidence": "verify"
+   },
+   {
+    "dr": 4269,
+    "year": 2016,
+    "title": "Tax Day floods",
+    "type": "Flood",
+    "confidence": "verify"
+   },
+   {
+    "dr": 4223,
+    "year": 2015,
+    "title": "Memorial Day floods",
+    "type": "Flood",
+    "confidence": "verify"
+   },
+   {
+    "dr": 1791,
+    "year": 2008,
+    "title": "Hurricane Ike",
+    "type": "Hurricane",
+    "confidence": "verify"
+   }
+  ],
+  "federal": {
+   "arpaSlfrf": 915.2,
+   "notes": [
+    "Large FEMA Public Assistance and HUD CDBG-DR/MIT exposure tied to Harvey recovery (administered partly through Texas GLO).",
+    "Harris County Flood Control District is a major federal cost-share partner (USACE)."
+   ],
+   "confidence": "verify"
+  },
+  "intel": {
+   "contracts": [
+    {
+     "vendor": "Flock Safety",
+     "scope": "License-plate reader camera network",
+     "status": "Active; judge-elect has called for changes",
+     "confidence": "reported",
+     "source": "https://www.click2houston.com/decision-2026/2026/11/04/letitia-plummer-declares-historic-victory-in-harris-county-judge-race-beating-orlando-sanchez/"
+    }
+   ],
+   "sources": [
+    "Harris County Purchasing Agent — bid/award postings",
+    "Commissioners Court agendas & approved court orders",
+    "USAspending sub-awards where Harris County is prime recipient (scripts/fetch-usaspending.mjs)"
+   ]
+  }
+ },
+ "48113": {
+  "seat": "Dallas",
+  "judge": {
+   "name": "Clay Lewis Jenkins",
+   "party": "D",
+   "status": "Re-elected (reported)"
+  },
+  "race2026": {
+   "winner": "Clay Lewis Jenkins (D)",
+   "called": "Reported by The Dallas Morning News; Democrats held countywide seats",
+   "confidence": "reported",
+   "source": "https://www.dallasnews.com/news/elections/article/jenkins-sommerman-top-dallas-county-democrats-22498138.php",
+   "officialResults": "https://www.dallascountyvotes.org/"
+  },
+  "priorities": [
+   {
+    "title": "Jail & behavioral health",
+    "detail": "Jail population, mental-health diversion, Parkland/public-health coordination.",
+    "confidence": "verify"
+   },
+   {
+    "title": "Infrastructure & growth",
+    "detail": "Major capital program, roads, I-30/I-345 corridors, inland port area.",
+    "confidence": "verify"
+   },
+   {
+    "title": "Emergency management",
+    "detail": "Tornado and flash-flood exposure; Uri grid failure response.",
+    "confidence": "verify"
+   }
+  ],
+  "disasters": [
+   {
+    "dr": 4586,
+    "year": 2021,
+    "title": "Winter Storm Uri",
+    "type": "Severe Ice Storm",
+    "confidence": "verify"
+   },
+   {
+    "dr": 4485,
+    "year": 2020,
+    "title": "COVID-19 Pandemic",
+    "type": "Biological",
+    "confidence": "verify"
+   },
+   {
+    "dr": 4255,
+    "year": 2015,
+    "title": "Severe winter storms, tornadoes, flooding (Garland/Rowlett tornado)",
+    "type": "Severe Storm",
+    "confidence": "verify"
+   }
+  ],
+  "federal": {
+   "arpaSlfrf": 508.0,
+   "notes": [],
+   "confidence": "verify"
+  },
+  "intel": {
+   "contracts": [],
+   "sources": [
+    "Dallas County Purchasing — awards",
+    "Commissioners Court briefing & formal agendas",
+    "USAspending sub-awards"
+   ]
+  }
+ },
+ "48439": {
+  "seat": "Fort Worth",
+  "judge": {
+   "name": "Alisa Simmons",
+   "party": "D",
+   "status": "Declared victory (reported) — seat flip",
+   "outgoing": "Tim O'Hare (R)",
+   "takesOffice": "2027-01-01"
+  },
+  "race2026": {
+   "winner": "Alisa Simmons (D)",
+   "runnerUp": "Tim O'Hare (R, incumbent)",
+   "called": "Simmons declared victory; confirm concession/canvass",
+   "confidence": "reported",
+   "source": "https://www.kera.org/2026/11/03/democrat-alisa-simmons-claims-victory-in-race-for-tarrant-county-judge-over-republican-tim-ohare/"
+  },
+  "priorities": [
+   {
+    "title": "Leadership transition",
+    "detail": "Partisan flip of the county's top seat; expect review of O'Hare-era policies and contracts.",
+    "confidence": "reported"
+   },
+   {
+    "title": "Commissioners Court control",
+    "detail": "TAC counts show Democrats winning Pct. 2 (open seat, Jared Williams) and flipping Pct. 4 (Nydia Cardenas over incumbent Manny Ramirez) alongside the judge seat — likely a new Democratic court majority. Confirm full court composition.",
+    "confidence": "reported"
+   },
+   {
+    "title": "Elections administration",
+    "detail": "Polling-site reductions were contested before the election.",
+    "confidence": "reported"
+   },
+   {
+    "title": "Jail conditions",
+    "detail": "In-custody deaths and jail oversight have been a recurring issue.",
+    "confidence": "verify"
+   },
+   {
+    "title": "Growth & transportation",
+    "detail": "Fast-growing exurban precincts, road bonds.",
+    "confidence": "verify"
+   }
+  ],
+  "disasters": [
+   {
+    "dr": 4586,
+    "year": 2021,
+    "title": "Winter Storm Uri",
+    "type": "Severe Ice Storm",
+    "confidence": "verify"
+   },
+   {
+    "dr": 4485,
+    "year": 2020,
+    "title": "COVID-19 Pandemic",
+    "type": "Biological",
+    "confidence": "verify"
+   }
+  ],
+  "federal": {
+   "arpaSlfrf": 403.8,
+   "notes": [],
+   "confidence": "verify"
+  },
+  "intel": {
+   "contracts": [],
+   "sources": [
+    "Tarrant County Purchasing — awards",
+    "Commissioners Court court orders",
+    "USAspending sub-awards"
+   ]
+  }
+ },
+ "48029": {
+  "seat": "San Antonio",
+  "judge": {
+   "name": "Ron Nirenberg",
+   "party": "D",
+   "status": "Declared victory (reported)",
+   "outgoing": "Peter Sakai (D) — lost March primary",
+   "takesOffice": "2027-01-01"
+  },
+  "race2026": {
+   "winner": "Ron Nirenberg (D)",
+   "runnerUp": "Patrick Von Dohlen (R)",
+   "called": "Nirenberg declared victory; confirm canvass",
+   "primary": "Nirenberg 62.2% / Sakai 37.8% (D primary, Mar 3)",
+   "confidence": "reported",
+   "source": "https://sanantonioreport.org/who-won-bexar-county-judge-race-2026-election-result/"
+  },
+  "priorities": [
+   {
+    "title": "Jail spending",
+    "detail": "Jail costs were a central issue in the general-election debate.",
+    "confidence": "reported"
+   },
+   {
+    "title": "Managing growth",
+    "detail": "Growth and infrastructure on the county's fringe.",
+    "confidence": "reported"
+   },
+   {
+    "title": "Sports & entertainment district",
+    "detail": "County venue-tax funding tied to the downtown arena project.",
+    "confidence": "verify"
+   },
+   {
+    "title": "Flood control",
+    "detail": "Flash-flood corridors and low-water crossings.",
+    "confidence": "verify"
+   }
+  ],
+  "disasters": [
+   {
+    "dr": 4586,
+    "year": 2021,
+    "title": "Winter Storm Uri",
+    "type": "Severe Ice Storm",
+    "confidence": "verify"
+   },
+   {
+    "dr": 4485,
+    "year": 2020,
+    "title": "COVID-19 Pandemic",
+    "type": "Biological",
+    "confidence": "verify"
+   }
+  ],
+  "federal": {
+   "arpaSlfrf": 388.9,
+   "notes": [
+    "Joint Base San Antonio drives significant DoD spending in the county."
+   ],
+   "confidence": "verify"
+  },
+  "intel": {
+   "contracts": [],
+   "sources": [
+    "Bexar County Purchasing — awards",
+    "Commissioners Court agendas",
+    "USAspending sub-awards"
+   ]
+  }
+ },
+ "48453": {
+  "seat": "Austin",
+  "judge": {
+   "name": "Andy Brown",
+   "party": "D",
+   "status": "Incumbent (pre-election) — results pending ingest"
+  },
+  "race2026": {
+   "pending": true,
+   "officialResults": "https://countyclerk.traviscountytx.gov/"
+  },
+  "priorities": [
+   {
+    "title": "Affordability & housing",
+    "detail": "Housing costs, homelessness services.",
+    "confidence": "verify"
+   },
+   {
+    "title": "Jail & justice",
+    "detail": "Jail design/size debate, court backlogs.",
+    "confidence": "verify"
+   },
+   {
+    "title": "Wildfire & flood",
+    "detail": "WUI wildfire risk; Hill Country flash floods.",
+    "confidence": "verify"
+   }
+  ],
+  "disasters": [
+   {
+    "dr": 4879,
+    "year": 2025,
+    "title": "Severe storms, straight-line winds and flooding (July 2025 Hill Country floods)",
+    "type": "Flood",
+    "confidence": "verify"
+   },
+   {
+    "dr": 4586,
+    "year": 2021,
+    "title": "Winter Storm Uri",
+    "type": "Severe Ice Storm",
+    "confidence": "verify"
+   },
+   {
+    "dr": 4485,
+    "year": 2020,
+    "title": "COVID-19 Pandemic",
+    "type": "Biological",
+    "confidence": "verify"
+   },
+   {
+    "dr": 4223,
+    "year": 2015,
+    "title": "Memorial Day floods",
+    "type": "Flood",
+    "confidence": "verify"
+   }
+  ],
+  "federal": {
+   "arpaSlfrf": 247.6,
+   "notes": [],
+   "confidence": "verify"
+  },
+  "intel": {
+   "contracts": [],
+   "sources": [
+    "Travis County Purchasing — awards",
+    "Commissioners Court voting session agendas",
+    "USAspending sub-awards"
+   ]
+  }
+ },
+ "48085": {
+  "seat": "McKinney",
+  "judge": {
+   "name": "Chris Hill",
+   "party": "R",
+   "status": "Incumbent — razor-thin lead (TAC unofficial)"
+  },
+  "race2026": {
+   "called": "Too close to call on TAC count: Chris Hill (R, inc.) 50.2% vs John R. \"Buster\" Brown (D) 49.8%",
+   "confidence": "reported"
+  },
+  "priorities": [
+   {
+    "title": "Roads & mobility",
+    "detail": "Outer loop, FM/SH widening to keep pace with growth.",
+    "confidence": "verify"
+   },
+   {
+    "title": "Low tax rate",
+    "detail": "Maintaining one of the lowest county tax rates in Texas.",
+    "confidence": "verify"
+   }
+  ],
+  "disasters": [
+   {
+    "dr": 4586,
+    "year": 2021,
+    "title": "Winter Storm Uri",
+    "type": "Severe Ice Storm",
+    "confidence": "verify"
+   },
+   {
+    "dr": 4485,
+    "year": 2020,
+    "title": "COVID-19 Pandemic",
+    "type": "Biological",
+    "confidence": "verify"
+   }
+  ],
+  "federal": {
+   "arpaSlfrf": 219.4,
+   "notes": [],
+   "confidence": "verify"
+  },
+  "intel": {
+   "contracts": [],
+   "sources": [
+    "Collin County Purchasing — awards",
+    "Commissioners Court agendas",
+    "USAspending sub-awards"
+   ]
+  }
+ },
+ "48121": {
+  "seat": "Denton",
+  "judge": {
+   "name": "Andy Eads",
+   "party": "R",
+   "status": "Incumbent (pre-election) — results pending ingest"
+  },
+  "race2026": {
+   "pending": true
+  },
+  "priorities": [
+   {
+    "title": "Growth & roads",
+    "detail": "Rapid suburban growth, road bond delivery.",
+    "confidence": "verify"
+   },
+   {
+    "title": "Public safety facilities",
+    "detail": "Jail and courts capacity.",
+    "confidence": "verify"
+   }
+  ],
+  "disasters": [
+   {
+    "dr": 4586,
+    "year": 2021,
+    "title": "Winter Storm Uri",
+    "type": "Severe Ice Storm",
+    "confidence": "verify"
+   },
+   {
+    "dr": 4485,
+    "year": 2020,
+    "title": "COVID-19 Pandemic",
+    "type": "Biological",
+    "confidence": "verify"
+   }
+  ],
+  "federal": {
+   "arpaSlfrf": 171.7,
+   "notes": [],
+   "confidence": "verify"
+  },
+  "intel": {
+   "contracts": [],
+   "sources": [
+    "Denton County Purchasing — awards",
+    "Commissioners Court agendas",
+    "USAspending sub-awards"
+   ]
+  }
+ },
+ "48157": {
+  "seat": "Richmond",
+  "judge": {
+   "name": "Daniel Wong",
+   "party": "R",
+   "status": "Interim judge (appointed after KP George's suspension) — results pending ingest",
+   "challenger": "Dexter McCoy (D), Pct. 4 Commissioner"
+  },
+  "race2026": {
+   "pending": true,
+   "candidates": [
+    "Daniel Wong (R)",
+    "Dexter McCoy (D)"
+   ],
+   "primary": "KP George lost the GOP primary (8.4%); McCoy won the D runoff 74.4%",
+   "poll": "TSU poll (Sep 9–Oct 2): McCoy 49, Wong 40",
+   "confidence": "reported",
+   "source": "https://en.wikipedia.org/wiki/2026_Fort_Bend_County_Judge_election"
+  },
+  "priorities": [
+   {
+    "title": "Leadership stability",
+    "detail": "Suspension of KP George and legal fight over the interim appointment.",
+    "confidence": "reported"
+   },
+   {
+    "title": "Drainage & flooding",
+    "detail": "Brazos River flooding exposure; levee improvement districts.",
+    "confidence": "verify"
+   },
+   {
+    "title": "Growth & mobility",
+    "detail": "Toll road and arterial expansion.",
+    "confidence": "verify"
+   }
+  ],
+  "disasters": [
+   {
+    "dr": 4798,
+    "year": 2024,
+    "title": "Hurricane Beryl",
+    "type": "Hurricane",
+    "confidence": "verify"
+   },
+   {
+    "dr": 4586,
+    "year": 2021,
+    "title": "Winter Storm Uri",
+    "type": "Severe Ice Storm",
+    "confidence": "verify"
+   },
+   {
+    "dr": 4485,
+    "year": 2020,
+    "title": "COVID-19 Pandemic",
+    "type": "Biological",
+    "confidence": "verify"
+   },
+   {
+    "dr": 4332,
+    "year": 2017,
+    "title": "Hurricane Harvey",
+    "type": "Hurricane",
+    "confidence": "verify"
+   }
+  ],
+  "federal": {
+   "arpaSlfrf": 157.8,
+   "notes": [],
+   "confidence": "verify"
+  },
+  "intel": {
+   "contracts": [],
+   "sources": [
+    "Fort Bend County Purchasing — awards",
+    "Commissioners Court agendas",
+    "USAspending sub-awards"
+   ]
+  }
+ },
+ "48215": {
+  "seat": "Edinburg",
+  "judge": {
+   "name": "Richard F. Cortez",
+   "party": "D",
+   "status": "Incumbent (pre-election) — results pending ingest"
+  },
+  "race2026": {
+   "pending": true
+  },
+  "priorities": [
+   {
+    "title": "Drainage",
+    "detail": "Repeated flash flooding; drainage district bond projects.",
+    "confidence": "verify"
+   },
+   {
+    "title": "Border & trade",
+    "detail": "Ports of entry, trade corridors, border security spending.",
+    "confidence": "verify"
+   },
+   {
+    "title": "Health care access",
+    "detail": "Indigent care, UTRGV medical school partnership.",
+    "confidence": "verify"
+   }
+  ],
+  "disasters": [
+   {
+    "dr": 4586,
+    "year": 2021,
+    "title": "Winter Storm Uri",
+    "type": "Severe Ice Storm",
+    "confidence": "verify"
+   },
+   {
+    "dr": 4572,
+    "year": 2020,
+    "title": "Hurricane Hanna",
+    "type": "Hurricane",
+    "confidence": "verify"
+   },
+   {
+    "dr": 4485,
+    "year": 2020,
+    "title": "COVID-19 Pandemic",
+    "type": "Biological",
+    "confidence": "verify"
+   }
+  ],
+  "federal": {
+   "arpaSlfrf": 168.5,
+   "notes": [],
+   "confidence": "verify"
+  },
+  "intel": {
+   "contracts": [],
+   "sources": [
+    "Hidalgo County Purchasing — awards",
+    "Commissioners Court agendas",
+    "USAspending sub-awards"
+   ]
+  }
+ },
+ "48141": {
+  "seat": "El Paso",
+  "judge": {
+   "name": "Ricardo Samaniego",
+   "party": "D",
+   "status": "Incumbent (pre-election) — results pending ingest"
+  },
+  "race2026": {
+   "pending": true
+  },
+  "priorities": [
+   {
+    "title": "Migrant operations & border",
+    "detail": "Federal reimbursement for migrant sheltering; port-of-entry capacity.",
+    "confidence": "verify"
+   },
+   {
+    "title": "Fort Bliss & defense economy",
+    "detail": "DoD-related growth and infrastructure.",
+    "confidence": "verify"
+   },
+   {
+    "title": "Water & heat",
+    "detail": "Water supply and extreme-heat resilience.",
+    "confidence": "verify"
+   }
+  ],
+  "disasters": [
+   {
+    "dr": 4586,
+    "year": 2021,
+    "title": "Winter Storm Uri",
+    "type": "Severe Ice Storm",
+    "confidence": "verify"
+   },
+   {
+    "dr": 4485,
+    "year": 2020,
+    "title": "COVID-19 Pandemic",
+    "type": "Biological",
+    "confidence": "verify"
+   }
+  ],
+  "federal": {
+   "arpaSlfrf": 163.7,
+   "notes": [
+    "FEMA Shelter and Services Program (migrant reimbursement) has been a notable federal stream."
+   ],
+   "confidence": "verify"
+  },
+  "intel": {
+   "contracts": [],
+   "sources": [
+    "El Paso County Purchasing — awards",
+    "Commissioners Court agendas",
+    "USAspending sub-awards"
+   ]
+  }
+ }
+}
